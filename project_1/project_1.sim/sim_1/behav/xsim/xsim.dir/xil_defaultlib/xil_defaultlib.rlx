@@ -1,0 +1,10 @@
+0.7
+2020.2
+Dec 15 2024
+09:04:49
+/home/a02447865/Lab10/project_1/project_1.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+/home/a02447865/Lab10/project_1/project_1.srcs/sim_1/new/VendingFSM_TB.v,1796251159,verilog,,,,VendingFSM_TB,,,,,,,,
+/home/a02447865/Lab10/project_1/project_1.srcs/sources_1/new/Vending_Binary_D.v,1796244660,verilog,,/home/a02447865/Lab10/project_1/project_1.srcs/sim_1/new/VendingFSM_TB.v,,Vending_Binary_D,,,,,,,,
+/home/a02447865/Lab10/project_1/project_1.srcs/sources_1/new/Vending_Binary_JK.v,1796250355,verilog,,/home/a02447865/Lab10/project_1/project_1.srcs/sim_1/new/VendingFSM_TB.v,,Vending_Binary_JK,,,,,,,,
+/home/a02447865/Lab10/project_1/project_1.srcs/sources_1/new/Vending_OneHot_D.v,1796243261,verilog,,/home/a02447865/Lab10/project_1/project_1.srcs/sim_1/new/VendingFSM_TB.v,,Vending_OneHot_D,,,,,,,,
+/home/a02447865/Lab10/project_1/project_1.srcs/sources_1/new/Vending_OneHot_JK.v,1796252685,verilog,,/home/a02447865/Lab10/project_1/project_1.srcs/sim_1/new/VendingFSM_TB.v,,Vending_OneHot_JK,,,,,,,,

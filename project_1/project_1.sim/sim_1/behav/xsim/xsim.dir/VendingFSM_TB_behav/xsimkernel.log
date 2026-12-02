@@ -1,0 +1,4 @@
+Running: xsim.dir/VendingFSM_TB_behav/xsimk -simmode gui -wdb VendingFSM_TB_behav.wdb -simrunnum 0 -socket 40615
+Design successfully loaded
+Design Loading Memory Usage: 392932 KB (Peak: 393052 KB)
+Design Loading CPU Usage: 1100 ms

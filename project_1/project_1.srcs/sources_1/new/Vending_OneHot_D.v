@@ -35,22 +35,35 @@ module Vending_OneHot_D(
     localparam [3:0] S_15   = 4'b1000;
     
     always @(posedge clk or posedge reset) begin
-        if(reset) state <= S_0;
-        else begin
+        if(reset) begin
+            state <= S_0;
+//            value <= 4'b0000;
+//            dispense <= 1'b0;
+        end else begin
             state <= next_state;
             dispense <= next_out;
-        end
+        end 
     end
     
     always @(*) begin
         next_state = state;
-        next_out = 1'b0;        
         
+        // output logic
+        if(state == S_15) next_out = 1'b1;
+        else next_out = 1'b0;
+        
+        //next state logic
         next_state[0] = (state[0] & ~nickel & ~dime);                                   //S_0
         next_state[1] = (state[0] & nickel);                                            //S_5
         next_state[2] = ((state[1] & nickel) | (state[0] & dime));                      //S_10
         next_state[3] = (state[3] | (state[1] & dime) | (state[2] & (nickel | dime)));  //S_15
-                
+        
+        //value output logic
+        value[0] = (state[1] | state[3]);
+        value[1] = (state[2] | state[3]);
+        value[2] = (state[1] | state[3]);
+        value[3] = (state[2] | state[3]);
+        
     end
     
     

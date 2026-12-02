@@ -24,6 +24,7 @@ module Vending_Binary_D(
         input wire clk, reset, nickel, dime,
         output reg dispense,
         output reg [3:0] value
+        //output reg [1:0] state_out
     );
     
     reg [1:0] state, next_state;
@@ -44,8 +45,19 @@ module Vending_Binary_D(
      
     always @(*) begin
         next_state  = state;
-        next_out    = 1'b0;
+
+        // output logic
+        if(state == S_15) next_out = 1'b1;
+        else next_out = 1'b0;
         
+        // value output logic
+        value[0] = next_state[0];
+        value[1] = next_state[1];
+        value[2] = next_state[0];
+        value[3] = next_state[1];
+        
+        
+        // next state logic
         case(state)
             S_0: begin 
                 if (nickel)     next_state = S_5;
@@ -69,5 +81,5 @@ module Vending_Binary_D(
             default: next_state = S_0;            
         endcase
     end
-        
+    
 endmodule
