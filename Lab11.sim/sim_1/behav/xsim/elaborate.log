@@ -1,0 +1,26 @@
+Vivado Simulator v2024.2.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /ece/vivado/Vivado/2024.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot state_machine_TB_behav xil_defaultlib.state_machine_TB xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/mealy_debounce.v" Line 1. Module mealy_debounce doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/clock_divider.v" Line 1. Module clock_divider doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/mealy_debounce.v" Line 1. Module mealy_debounce doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/clock_divider.v" Line 1. Module clock_divider doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/mealy_debounce.v" Line 1. Module mealy_debounce doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/clock_divider.v" Line 1. Module clock_divider doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/mealy_debounce.v" Line 1. Module mealy_debounce doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/Lab11/clock_divider.v" Line 1. Module clock_divider doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.clock_divider
+Compiling module xil_defaultlib.mealy_debounce
+Compiling module xil_defaultlib.pulse
+Compiling module xil_defaultlib.state_machine
+Compiling module xil_defaultlib.state_machine_TB
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot state_machine_TB_behav

@@ -1,8 +1,6 @@
 module mealy_debounce (
     input wire clk, rst, btn,
-    output reg btn_deb,
-    output reg [1:0] state_value,
-    output reg m_value
+    output reg btn_deb
 );
 
 reg [1:0] state, next_state;
@@ -62,9 +60,6 @@ always @(*) begin
         end
         default: next_state = idle;
     endcase
-
-    state_value = next_state;
-    m_value = M;
 end
 
 endmodule

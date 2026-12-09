@@ -1,0 +1,10 @@
+0.7
+2020.2
+Dec 15 2024
+09:04:49
+/home/a02447865/Lab11/Lab11.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+/home/a02447865/Lab11/Lab11.srcs/sim_1/new/state_machine_TB.v,1796855792,verilog,,,,state_machine_TB,,,,,,,,
+/home/a02447865/Lab11/Lab11.srcs/sources_1/new/pulse.v,1796853735,verilog,,/home/a02447865/Lab11/Lab11.srcs/sources_1/new/state_machine.v,,pulse,,,,,,,,
+/home/a02447865/Lab11/Lab11.srcs/sources_1/new/state_machine.v,1796855519,verilog,,/home/a02447865/Lab11/Lab11.srcs/sim_1/new/state_machine_TB.v,,state_machine,,,,,,,,
+/home/a02447865/Lab11/clock_divider.v,1796846716,verilog,,/home/a02447865/Lab11/mealy_debounce.v,,clock_divider,,,,,,,,
+/home/a02447865/Lab11/mealy_debounce.v,1796846716,verilog,,,,mealy_debounce,,,,,,,,
