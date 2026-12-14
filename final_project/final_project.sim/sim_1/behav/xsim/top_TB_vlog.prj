@@ -1,0 +1,26 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../final/finalProject/add_sub_4bit.v" \
+"../../../../../final/finalProject/comparator_1bit.v" \
+"../../../../../final/finalProject/comparator_2bit.v" \
+"../../../../../final/finalProject/comparator_4bit.v" \
+"../../../../../final/finalProject/dabble.v" \
+"../../../../../final/finalProject/decoder_2to4.v" \
+"../../../../../final/finalProject/decoder_4to16.v" \
+"../../../../../final/finalProject/decoder_buffer.v" \
+"../../../../../final/finalProject/fsm.v" \
+"../../../../../final/finalProject/full_adder.v" \
+"../../../../../final/finalProject/inverter_8bit.v" \
+"../../../../../final/finalProject/mult_4bit.v" \
+"../../../../final_project.srcs/sources_1/new/mux_7seg.v" \
+"../../../../../final/finalProject/mux_8bit.v" \
+"../../../../final_project.srcs/sources_1/new/segment_reg.v" \
+"../../../../../final/finalProject/seven_seg_decoder.v" \
+"../../../../../final/finalProject/top.v" \
+"../../../../../final/finalProject/top_TB.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

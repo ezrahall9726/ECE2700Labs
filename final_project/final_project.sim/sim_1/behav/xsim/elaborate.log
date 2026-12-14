@@ -1,0 +1,173 @@
+Vivado Simulator v2024.2.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: /ece/vivado/Vivado/2024.2/bin/unwrapped/lnx64.o/xelab --incr --debug typical --relax --mt 8 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot top_TB_behav xil_defaultlib.top_TB xil_defaultlib.glbl -log elaborate.log 
+Using 8 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/fsm.v" Line 1. Module fsm doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/mult_4bit.v" Line 1. Module mult_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_4bit.v" Line 1. Module comparator_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_2bit.v" Line 1. Module comparator_2bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_2bit.v" Line 1. Module comparator_2bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_buffer.v" Line 1. Module decoder_buffer doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/inverter_8bit.v" Line 1. Module inverter_8bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_4to16.v" Line 1. Module decoder_4to16 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_4to16.v" Line 1. Module decoder_4to16 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_4to16.v" Line 1. Module decoder_4to16 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/fsm.v" Line 1. Module fsm doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/mult_4bit.v" Line 1. Module mult_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_4bit.v" Line 1. Module comparator_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_2bit.v" Line 1. Module comparator_2bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_2bit.v" Line 1. Module comparator_2bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/comparator_1bit.v" Line 1. Module comparator_1bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_buffer.v" Line 1. Module decoder_buffer doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/inverter_8bit.v" Line 1. Module inverter_8bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/add_sub_4bit.v" Line 1. Module add_sub_4bit doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/full_adder.v" Line 1. Module full_adder doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/dabble.v" Line 1. Module dabble doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_4to16.v" Line 1. Module decoder_4to16 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_4to16.v" Line 1. Module decoder_4to16 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_4to16.v" Line 1. Module decoder_4to16 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "/home/a02447865/final/finalProject/decoder_2to4.v" Line 1. Module decoder_2to4 doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.fsm
+Compiling module xil_defaultlib.full_adder
+Compiling module xil_defaultlib.add_sub_4bit
+Compiling module xil_defaultlib.mult_4bit
+Compiling module xil_defaultlib.comparator_1bit
+Compiling module xil_defaultlib.comparator_2bit
+Compiling module xil_defaultlib.comparator_4bit
+Compiling module xil_defaultlib.mux_8bit
+Compiling module xil_defaultlib.inverter_8bit
+Compiling module xil_defaultlib.dabble
+Compiling module xil_defaultlib.decoder_buffer
+Compiling module xil_defaultlib.decoder_2to4
+Compiling module xil_defaultlib.decoder_4to16
+Compiling module xil_defaultlib.seven_seg_decoder
+Compiling module xil_defaultlib.segment_reg
+Compiling module xil_defaultlib.mux_7seg
+Compiling module xil_defaultlib.top
+Compiling module xil_defaultlib.top_TB
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot top_TB_behav

@@ -1,0 +1,36 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/add_sub_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module add_sub_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/comparator_1bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module comparator_1bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/comparator_2bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module comparator_2bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/comparator_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module comparator_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/dabble.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dabble
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/decoder_2to4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_2to4
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/decoder_4to16.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_4to16
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/decoder_buffer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module decoder_buffer
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/fsm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fsm
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/full_adder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module full_adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/inverter_8bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module inverter_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/mult_4bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mult_4bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final_project/final_project.srcs/sources_1/new/mux_7seg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_7seg
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/mux_8bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final_project/final_project.srcs/sources_1/new/segment_reg.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module segment_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/seven_seg_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module seven_seg_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02447865/final/finalProject/top_TB.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module top_TB
